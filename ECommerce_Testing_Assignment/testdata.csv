@@ -1,0 +1,2 @@
+firstName,lastName,email,password,telephone,address1,city,zip,country,region
+Alex,Tester,alex.tester+{ts}@example.com,P@ssw0rd123,9000000000,221B Baker Street,London,12345,United Kingdom,Greater London
